@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Cryptographic keys
+.keys/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Build and test output
+coverage/
+dist/
+build/
+
+# Operating system
+.DS_Store
+Thumbs.db
